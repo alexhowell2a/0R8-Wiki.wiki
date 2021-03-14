@@ -1,4 +1,4 @@
-Sanity is the presumed name of a robot in-game.
+Sanity is the presumed name of a robot in-game. tommytee made the connection between the two photos from Devlog 8 and 9
 
 Sanity supposedly looks like this:
 
