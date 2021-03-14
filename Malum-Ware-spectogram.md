@@ -1,5 +1,6 @@
 ## WaterSword finding:
-A Glimpse
+
+### A Glimpse
 On the 29th of February, Rio uploaded a video to his youtube channel titled “A Glimpse” The video was a shaky video of a building, that had the logo of the facility the game takes place in on it. There were weird squiggly noises playing as well. The description had a message encoded in Base64 in it.
 
 The description message was: “U3BlY3Ryb2dyYW0gVHJhbnNtaXNzaW9uIFRlc3QK”
