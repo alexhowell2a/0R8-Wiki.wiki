@@ -1,5 +1,6 @@
-## WaterSword's quote about Devlog 8:
-"Devlog 8
+## WaterSword's findings:
+### Devlog 8
+
 In the 8th devlog video, in the end, There was an image of a creepy face visible, while you could hear morse code being played. The same morse code message was also visible in the video’s description, together with another message in zalgo text.
 
 The morse code message was: -- --- .-. . / - .... .- -. / -- . . - ... / - .... . / . -.-- . .-.-.-
