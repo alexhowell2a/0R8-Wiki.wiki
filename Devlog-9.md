@@ -1,7 +1,7 @@
 ## WaterSword discovery:
 
-"Devlog 9
-In devlog 9, there again were clues. This time it was an image of a robotlike blueprint and morse code playing. There was also a message encoded in hex values in the description.
+### Devlog 9
+"In devlog 9, there again were clues. This time it was an image of a robotlike blueprint and morse code playing. There was also a message encoded in hex values in the description.
 
 The description message was “537469636b2074696c6c2074686520656e64”
 which decodes to: “Stick till the end”
@@ -14,7 +14,7 @@ The image shown was this image:
 
 An image of a robot blueprint. The name of the blueprint is “Prototype C-1” on the blueprint it also says: “I-chip (alpha)” and “(something unreadable) design patent” and “patient No 1011492026” I suspect that this robot will be an enemy in the game."
 
-Alex H, human, tommytee's discoveries:
+### Alex H, human, tommytee's discoveries:
 Prototype C-1 i-chip (o-phe) (could be alpha idk)
 (something unreadable) Design Patent
 Patent No. 1911492025
