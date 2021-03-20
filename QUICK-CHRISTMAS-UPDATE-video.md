@@ -14,4 +14,6 @@ They have been acting weirder than usual, i'm going to have to stay low
 
 I hear footsteps... I hope you get this...
 
-SSB0aGluayB0aGV5IGtub3c= (decoded to "I think they know")
+S5asbCB3aWxslGJllGJhY2sujCg== (decoded to "I will be back" , thanks to tommytee for the discovery)
+
+SSB0aGluayB0aGV5IGtub3c= (decoded to "I think they know") (written in the video's description)
