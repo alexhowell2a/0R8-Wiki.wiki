@@ -28,8 +28,11 @@ Click on any of the buttons to get to the desired page.
 
 
 <h1 align="center">Contributors</h1>
-<img class="circular--square" src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
-<img class="circular--square" src="https://cdn.discordapp.com/avatars/541060306315771924/a74f582995f1dac55463915645045bc5.webp?size=128">
+<img src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
+<img src="https://cdn.discordapp.com/avatars/541060306315771924/a74f582995f1dac55463915645045bc5.webp?size=128">
+<img src="https://cdn.discordapp.com/avatars/324562831657926661/27a5792c405c54761ecd2b74258ae8a2.webp?size=128">
+<img src="https://cdn.discordapp.com/avatars/560586970729021442/5baf5c481b704d59492d375caf9737de.webp?size=128">
+<img src="https://cdn.discordapp.com/avatars/336966170961772544/b886bd33461814f13f58f01fa0268a81.webp?size=128">
 <h3 align="center">Tommytee | Human | WaterSword | Grimogriefer | Alex H</h3>
 
 
