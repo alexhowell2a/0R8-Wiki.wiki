@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/mcWFHyG/banner-theory.png" class="center">
+
 ## WaterSword discovery:
 
 ### Devlog 9
