@@ -1,6 +1,7 @@
 <html>
 
-<img src="https://i.ibb.co/9s6jN5f/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner.png" class="center">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/">
+<img src="https://i.ibb.co/9s6jN5f/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner.png" class="center"> </a>
 
 0R8 (or Orb) is a sci-fi first-person puzzle game where you solve puzzles by traveling between alternate dimensions and taking advantages of their differences. 
 You do this by using “the Orb” a device given to you early in the game. However, there are a lot of other mechanics accompanying this, such as various power sources and objects that need to be powered for you to continue. 
@@ -15,15 +16,15 @@ The 0R8 Wiki is a collaborative enciclopedia about the 0R8 series of video games
 
 Click on any of the buttons to get to the desired page.
 
-<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Characters">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Characters">
 <img src="https://i.ibb.co/RgNVBjL/0-R8-Mysteries-Wiki-Media.png" width="444.5"> </a>
-<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Locations">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Locations">
 <img src="https://i.ibb.co/w4X2yt8/0-R8-Mysteries-Wiki-Media-1.png" width="444.5"> </a>
-<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Mysteries">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Mysteries">
 <img src="https://i.ibb.co/NnhbR74/0-R8-Mysteries-Wiki-Media-3.png" width="444.5"> </a>
-<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Walkthroughs">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Walkthroughs">
 <img src="https://i.ibb.co/rZGxbWr/0-R8-Mysteries-Wiki-Media-2.png" width="444.5"> </a>
-<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Devlogs">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Devlogs">
 <img src="https://i.ibb.co/cLnkXTv/0-R8-Mysteries-Wiki-Media-4.png" width="444.5"> </a>
 
 
