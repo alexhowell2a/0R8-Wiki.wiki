@@ -26,4 +26,7 @@ Click on any of the buttons to get to the desired page.
 <a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Devlogs">
 <img src="https://i.ibb.co/cLnkXTv/0-R8-Mysteries-Wiki-Media-4.png" width="444.5"> </a>
 
+
+<h1 align="center">Contributors</h1>
+<img src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
 </html>
