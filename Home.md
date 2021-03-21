@@ -1,11 +1,5 @@
 <html>
 
-<style>
-.circular--square {
-  border-radius: 50%;
-}
-</style>
-
 <h1 align="center">0R8 Wiki</h1>
 
 0R8 (or Orb) is a sci-fi first-person puzzle game where you solve puzzles by traveling between alternate dimensions and taking advantages of their differences. 
