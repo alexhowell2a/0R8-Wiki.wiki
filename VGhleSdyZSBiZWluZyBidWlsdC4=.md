@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/mcWFHyG/banner-theory.png" class="center">
+
 ## WaterSword's discovery:
 ### Discord clue
 "After these two devlog videos, Rio sent a message in the discord server that was encoded in base64. He sent an image with it.
