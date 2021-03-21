@@ -11,6 +11,6 @@ A few discoveries are taken from WaterSword's 'The 0R8 Mysteries' Google Docs pa
 ***
 ## Categories:
 
-<img src="https://i.ibb.co/RgNVBjL/0-R8-Mysteries-Wiki-Media.png" width="350"> <img src="https://i.ibb.co/w4X2yt8/0-R8-Mysteries-Wiki-Media-1.png" width="350"> ![Mysteries](https://i.ibb.co/NnhbR74/0-R8-Mysteries-Wiki-Media-3.png) ![Walkthroughs](https://i.ibb.co/rZGxbWr/0-R8-Mysteries-Wiki-Media-2.png)
+<img src="https://i.ibb.co/RgNVBjL/0-R8-Mysteries-Wiki-Media.png" width="400"> <img src="https://i.ibb.co/w4X2yt8/0-R8-Mysteries-Wiki-Media-1.png" width="400"> ![Mysteries](https://i.ibb.co/NnhbR74/0-R8-Mysteries-Wiki-Media-3.png) ![Walkthroughs](https://i.ibb.co/rZGxbWr/0-R8-Mysteries-Wiki-Media-2.png)
 
 </html>
