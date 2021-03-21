@@ -53,6 +53,7 @@ Click on any of the buttons to get to the desired page.
 es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) - coming soon | fi-FI (Finnish) - coming soon | it-IT (Italian) - coming soon | de-DE (German) - coming soon
 
 <h1 align="center">0R8 Social Media</h1>
+
 Official 0R8 Discord Server: [Join](https://discord.gg/SM2PXvj)
 
 Official 0R8 Instagram page: [Follow](https://www.instagram.com/orb_game/)
