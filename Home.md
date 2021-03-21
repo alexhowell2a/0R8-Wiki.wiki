@@ -46,5 +46,6 @@ Click on any of the buttons to get to the desired page.
 <h3 align="center">KaosRio | Archer833 | Aksol | Chaotic smol Bean | DaEvilSquirrel | Kirby-chan | rozilla</h3>
 
 <h1 align="center">Pages of interest</h1>
+
 [Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Sanity](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Sanity) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot)
 </html>
