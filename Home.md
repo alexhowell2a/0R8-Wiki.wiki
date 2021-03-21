@@ -27,13 +27,22 @@ Click on any of the buttons to get to the desired page.
 <img src="https://i.ibb.co/cLnkXTv/0-R8-Mysteries-Wiki-Media-4.png" width="444.5"> </a>
 
 
-<h1 align="center">Contributors</h1>
+<h1 align="center">Wiki Contributors</h1>
 <img src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/541060306315771924/a74f582995f1dac55463915645045bc5.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/324562831657926661/27a5792c405c54761ecd2b74258ae8a2.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/560586970729021442/5baf5c481b704d59492d375caf9737de.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/336966170961772544/b886bd33461814f13f58f01fa0268a81.webp?size=128">
 <h3 align="center">Tommytee | Human | WaterSword | Grimogriefer | Alex H</h3>
+
+<h1 align="center">0R8 Developers</h1>
+<img src="https://cdn.discordapp.com/avatars/278205684494106625/1036be3f3593763b74ac221447326288.png?size=128">
+<img src="https://cdn.discordapp.com/avatars/232266915672752130/9abf52e83f1ea055aebc636825fd5dee.png?size=128">
+<img src="https://cdn.discordapp.com/avatars/220153299549028352/c6a090da6d192b3665be57f121372c8f.png?size=128">
+<img src="https://cdn.discordapp.com/avatars/320309412390764555/3a477b9cd123d095e2a2c17c88992e6b.png?size=128">
+<img src="https://cdn.discordapp.com/avatars/423823622302597120/50da5c9b4260470d4e1740dd6645b446.png?size=128">
+<img src="https://cdn.discordapp.com/avatars/365905957496029185/4be98f4b35c233908f10521ce0129301.png?size=128">
+<h3 align="center">KaosRio | Archer833 | Aksol | Chaotic smol Bean | DaEvilSquirrel | Kirby-chan | rozilla</h3>
 
 
 </html>
