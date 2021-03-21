@@ -27,6 +27,17 @@ Click on any of the buttons to get to the desired page.
 <a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Devlogs">
 <img src="https://i.ibb.co/cLnkXTv/0-R8-Mysteries-Wiki-Media-4.png" width="444.5"> </a>
 
+***
+<h1 align="center">Demo Download</h1>
+
+<h3 align="center">Installer Variant</h3>
+<a href="https://drive.google.com/file/d/1s38mEHn2ecT2ZULg_y0NBGmlgtqsM9lB/view">
+<img src="https://i.ibb.co/0C5Hwvs/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-1.png" class="center"> </a>
+
+<h3 align="center">ZIP Variant</h3>
+<a href="https://drive.google.com/file/d/10g32kOw2cbaM2JAWFPy7nzHdHDHzAQTF/view">
+<img src="https://i.ibb.co/0C5Hwvs/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-1.png" class="center"> </a>
+
 
 <h1 align="center">Wiki Contributors</h1>
 <img src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
