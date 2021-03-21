@@ -1,4 +1,4 @@
-# Welcome to the 0R8-Mysteries wiki!
+# Welcome to the 0R8 wiki!
 
 ## Here all the links leading to mysteries and theories will be added.
 
@@ -6,4 +6,8 @@
 
 A few discoveries are taken from WaterSword's 'The 0R8 Mysteries' Google Docs page, availabile here: [Link](https://docs.google.com/document/d/1gjxkSCE3tHliB7NX8JdCuppxhC31v4lt3TUZIxXnt4Y/edit#heading=h.gdgj5foi0tdg)
 
-There could be loads of secrets that haven't been found yet. There seems to be a lot of mentions about the number 8 in pictures. The majority of the random text that Rio writes occasionally, like "[VGhleSdyZSBiZWluZyBidWlsdC4=](https://github.com/alexhowell2a/0R8-Mysteries/wiki/VGhleSdyZSBiZWluZyBidWlsdC4=)" are base64 UTF-8 encoded characters that can be decoded to phrases or words.
+
+***
+## Categories:
+
+![Characters](https://i.ibb.co/RgNVBjL/0-R8-Mysteries-Wiki-Media.png) ![Locations](https://i.ibb.co/w4X2yt8/0-R8-Mysteries-Wiki-Media-1.png) ![Mysteries](https://i.ibb.co/NnhbR74/0-R8-Mysteries-Wiki-Media-3.png) ![Walkthroughs](https://i.ibb.co/rZGxbWr/0-R8-Mysteries-Wiki-Media-2.png)
