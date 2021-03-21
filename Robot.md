@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/DW4jWxg/banner-upcoming.png" class="center">
+
 ![](https://cdn.discordapp.com/attachments/705381723193606176/820696919827415050/image0.png)
 
 Higher brightness of this photo:
