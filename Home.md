@@ -29,7 +29,8 @@ Click on any of the buttons to get to the desired page.
 
 <h1 align="center">Contributors</h1>
 <img class="circular--square" src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
-<h3 align="center">Tommytee</h3>
+<img class="circular--square" src="https://cdn.discordapp.com/avatars/541060306315771924/a74f582995f1dac55463915645045bc5.webp?size=128">
+<h3 align="center">Tommytee | Human | WaterSword | Grimogriefer | Alex H</h3>
 
 
 </html>
