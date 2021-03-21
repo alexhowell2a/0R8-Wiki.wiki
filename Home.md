@@ -13,10 +13,15 @@ The 0R8 Wiki is a collaborative enciclopedia about the 0R8 series of video games
 ***
 <h1 align="center">Categories</h1>
 
+Click on any of the buttons to get to the desired page.
+
 <a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Characters">
 <img src="https://i.ibb.co/RgNVBjL/0-R8-Mysteries-Wiki-Media.png" width="444.5"> </a>
-<img src="https://i.ibb.co/w4X2yt8/0-R8-Mysteries-Wiki-Media-1.png" width="444.5"> 
-<img src="https://i.ibb.co/NnhbR74/0-R8-Mysteries-Wiki-Media-3.png" width="444.5"> 
-<img src="https://i.ibb.co/rZGxbWr/0-R8-Mysteries-Wiki-Media-2.png" width="444.5">
+<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Locations">
+<img src="https://i.ibb.co/w4X2yt8/0-R8-Mysteries-Wiki-Media-1.png" width="444.5"> </a>
+<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Mysteries">
+<img src="https://i.ibb.co/NnhbR74/0-R8-Mysteries-Wiki-Media-3.png" width="444.5"> </a>
+<a href="https://github.com/alexhowell2a/0R8-Mysteries/wiki/Walkthroughs">
+<img src="https://i.ibb.co/rZGxbWr/0-R8-Mysteries-Wiki-Media-2.png" width="444.5"> </a>
 
 </html>
