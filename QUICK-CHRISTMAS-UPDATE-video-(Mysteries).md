@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/mcWFHyG/banner-theory.png" class="center">
+
 [https://www.youtube.com/watch?v=KwOiCDESkMI&list=UUWO3fGdutdM3USOfWAndz6A&index=2](https://www.youtube.com/watch?v=KwOiCDESkMI&list=UUWO3fGdutdM3USOfWAndz6A&index=2)
 
 I hope someones getting this
