@@ -40,6 +40,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://cdn.discordapp.com/avatars/232266915672752130/9abf52e83f1ea055aebc636825fd5dee.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/220153299549028352/c6a090da6d192b3665be57f121372c8f.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/320309412390764555/3a477b9cd123d095e2a2c17c88992e6b.png?size=128">
+<img src="https://cdn.discordapp.com/avatars/152918499633659906/0dde5d6d4ec2b04a954694885aa5afc3.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/423823622302597120/50da5c9b4260470d4e1740dd6645b446.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/365905957496029185/4be98f4b35c233908f10521ce0129301.png?size=128">
 <h3 align="center">KaosRio | Archer833 | Aksol | Chaotic smol Bean | DaEvilSquirrel | Kirby-chan | rozilla</h3>
