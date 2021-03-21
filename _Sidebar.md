@@ -1,10 +1,10 @@
 # Sidebar
 * [Home][home]
-* [Characters] [chars]
-* [Locations] [locations]
-* [Mysteries] [mysteries]
-* [Walkthroughs] [walkthroughs]
-* [Devlogs] [devlogs]
+* [Characters][chars]
+* [Locations][locations]
+* [Mysteries][mysteries]
+* [Walkthroughs][walkthroughs]
+* [Devlogs][devlogs]
 * [Technical documentation] - Coming Soon
 * [User manual] - Coming Soon
 
