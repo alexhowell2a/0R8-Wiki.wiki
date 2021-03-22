@@ -32,6 +32,11 @@ Click on any of the buttons to get to the desired page.
 <img src="https://i.ibb.co/VC80YYq/0-R8-Mysteries-Wiki-Media-6.png" width="444.5"> </a>
 
 ***
+<h1 align="center">Pages of interest</h1>
+
+[Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Sanity](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Sanity) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot) | [0R8 Main Menu](https://github.com/alexhowell2a/0R8-Wiki/wiki/Main-menu) | [Base64](https://github.com/alexhowell2a/0R8-Wiki/wiki/Base-64)
+
+***
 <h1 align="center">Demo Download</h1>
 
 <h3 align="center">Installer Variant</h3>
@@ -60,10 +65,6 @@ Click on any of the buttons to get to the desired page.
 <img src="https://cdn.discordapp.com/avatars/423823622302597120/50da5c9b4260470d4e1740dd6645b446.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/365905957496029185/4be98f4b35c233908f10521ce0129301.png?size=128">
 <h3 align="center">KaosRio | Archer833 | Aksol | Chaotic smol Bean | DaEvilSquirrel | Kirby-chan | rozilla</h3>
-
-<h1 align="center">Pages of interest</h1>
-
-[Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Sanity](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Sanity) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot) | [0R8 Main Menu](https://github.com/alexhowell2a/0R8-Wiki/wiki/Main-menu)
 
 <h1 align="center">Translations:</h1>
 es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) - coming soon | fi-FI (Finnish) - coming soon | it-IT (Italian) - coming soon | de-DE (German) - coming soon
