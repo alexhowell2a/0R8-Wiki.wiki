@@ -28,7 +28,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://i.ibb.co/cLnkXTv/0-R8-Mysteries-Wiki-Media-4.png" width="444.5"> </a>
 <a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/technical">
 <img src="https://i.ibb.co/Vt5J6B8/0-R8-Mysteries-Wiki-Media-5.png" width="444.5"> </a>
-<a href="https://github.com/alexhowell2a/OR8-Wiki/wiki/misc">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Miscellaneous">
 <img src="https://i.ibb.co/VC80YYq/0-R8-Mysteries-Wiki-Media-6.png" width="444.5"> </a>
 
 ***
