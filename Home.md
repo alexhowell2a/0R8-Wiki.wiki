@@ -54,7 +54,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://cdn.discordapp.com/avatars/324562831657926661/27a5792c405c54761ecd2b74258ae8a2.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/560586970729021442/5baf5c481b704d59492d375caf9737de.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/336966170961772544/b886bd33461814f13f58f01fa0268a81.webp?size=128">
-<h3 align="center">Tommytee | Human | WaterSword | Grimofender | Alex H</h3>
+<h3 align="center">Tommytee | [Human](https://twitter.com/Am_A_Hooman) | [WaterSword](https://www.twitch.tv/waterswordtv) | [grimofender](https://twitter.com/grimofender) | [Alex H](https://twitter.com/realTECPlayz)</h3>
 
 <h1 align="center">0R8 Developers</h1>
 <img src="https://cdn.discordapp.com/avatars/278205684494106625/1036be3f3593763b74ac221447326288.png?size=128">
@@ -64,7 +64,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://cdn.discordapp.com/avatars/152918499633659906/0dde5d6d4ec2b04a954694885aa5afc3.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/423823622302597120/50da5c9b4260470d4e1740dd6645b446.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/365905957496029185/4be98f4b35c233908f10521ce0129301.png?size=128">
-<h3 align="center">KaosRio | Archer833 | Aksol | Chaotic smol Bean | DaEvilSquirrel | Kirby-chan | rozilla</h3>
+<h3 align="center">[KaosRio](https://twitter.com/KaosRio) | [Archer833](https://twitter.com/archer8339) | [Aksol](https://steamcommunity.com/id/mrheadhunter99/) | [Chaotic smol Bean](https://steamcommunity.com/profiles/76561198867060713) | DaEvilSquirrel | Kirby-chan | [rozilla](https://steamcommunity.com/id/Hungrygremlin69)</h3>
 
 <h1 align="center">Translations:</h1>
 es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) - coming soon | fi-FI (Finnish) - coming soon | it-IT (Italian) - coming soon | de-DE (German) - coming soon
