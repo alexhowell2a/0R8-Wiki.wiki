@@ -76,4 +76,6 @@ Official 0R8 Instagram page: [Follow](https://www.instagram.com/orb_game/)
 
 Kaos Rio's YouTube channel: [Subscribe](https://www.youtube.com/channel/UCWO3fGdutdM3USOfWAndz6A)
 
+Kaos Rio's Twitter page: [Follow](https://twitter.com/KaosRio)
+
 </html>
