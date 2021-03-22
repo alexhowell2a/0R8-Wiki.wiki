@@ -1,8 +1,8 @@
 <img src="https://i.ibb.co/mcWFHyG/banner-theory.png" class="center">
 
-Sanity is the presumed name of a robot in-game. tommytee made the connection between the two photos from Devlog 8 and 9
+Everett is the presumed name of a robot in-game. WaterSword deciphered the name using the chiper "wvrzxrl" and the key "sanity".
 
-Sanity supposedly looks like this:
+Everett supposedly looks like this:
 
 ![](https://camo.githubusercontent.com/fe619bd74a6d928a2d3fff524d32eeec0c423b40b750696524ae8bebb14581f7/68747470733a2f2f6c68362e676f6f676c6575736572636f6e74656e742e636f6d2f554f6b484a55366444637655495f3055366158796a393049337170612d41363835724d34725469564656786d4a4642685a4976535663336e3644336b522d51424e417a69356e506e7034626d684a534144625438657069543731493538386947764d45386931744268746d5a59316875724a34354b457a557a7a4e5074534b645051713331765871)
 
