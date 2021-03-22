@@ -64,7 +64,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://cdn.discordapp.com/avatars/152918499633659906/0dde5d6d4ec2b04a954694885aa5afc3.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/423823622302597120/50da5c9b4260470d4e1740dd6645b446.png?size=128">
 <img src="https://cdn.discordapp.com/avatars/365905957496029185/4be98f4b35c233908f10521ce0129301.png?size=128">
-<h3 align="center"><a href="https://twitter.com/KaosRio">KaosRio</a> | <a href="https://twitter.com/archer8339">Arher833</a> | <a href="https://steamcommunity.com/id/mrheadhunter99/">Aksol</a> | <a href="https://steamcommunity.com/profiles/76561198867060713">Chaotic smol Bean</a> | DaEvilSquirrel | Kirby-chan | <a href-"https://steamcommunity.com/id/Hungrygremlin69">rozilla</a></h3>
+<h3 align="center"><a href="https://twitter.com/KaosRio">KaosRio</a> | <a href="https://twitter.com/archer8339">Arher833</a> | <a href="https://steamcommunity.com/id/mrheadhunter99/">Aksol</a> | <a href="https://steamcommunity.com/profiles/76561198867060713">Chaotic smol Bean</a> | DaEvilSquirrel | Kirby-chan | <a href="https://steamcommunity.com/id/Hungrygremlin69">rozilla</a></h3>
 
 <h1 align="center">Translations:</h1>
 es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) - coming soon | fi-FI (Finnish) - coming soon | it-IT (Italian) - coming soon | de-DE (German) - coming soon
