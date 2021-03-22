@@ -59,7 +59,7 @@ Click on any of the buttons to get to the desired page.
 
 <h1 align="center">Pages of interest</h1>
 
-[Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Sanity](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Sanity) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot)
+[Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Sanity](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Sanity) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot) | [0R8 Main Menu](https://github.com/alexhowell2a/0R8-Wiki/wiki/Main-menu)
 
 <h1 align="center">Translations:</h1>
 es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) - coming soon | fi-FI (Finnish) - coming soon | it-IT (Italian) - coming soon | de-DE (German) - coming soon
