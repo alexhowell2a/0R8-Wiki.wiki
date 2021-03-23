@@ -6,7 +6,7 @@
 0R8 (or Orb) is a sci-fi first-person puzzle game where you solve puzzles by traveling between alternate dimensions and taking advantages of their differences. 
 You do this by using “the Orb” a device given to you early in the game. However, there are a lot of other mechanics accompanying this, such as various power sources and objects that need to be powered for you to continue. 
 
-These mechanics communicate with each other and require the player to travel to other dimensions. In the demo you get to travel between 2 dimensions, however in the full version you start going between 2 and later 4 dimensions
+These mechanics communicate with each other and require the player to travel to other dimensions. In the demo you get to travel between 2 dimensions, however in the full version you start going between 2 and later 3 dimensions
 
 The 0R8 Wiki is a collaborative enciclopedia about the 0R8 series of video games. Anyone is free to suggest articles on the wiki or create new pages on missing content in order to share what they know. If you see something you'd like to improve, please feel free to help out by adding a new issue in the Issues tab.
 
