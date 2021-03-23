@@ -9,20 +9,23 @@
 
 <h2 class="center">0R8 Demo Soundtrack</h2>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ftn91UfR534" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+GitHub does not allow to embed videos directly, click on the thumbnails of any of the following videos to open YouTube.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Mq8MIe4KpcU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+NOTE: The videos are intended for use only in the 0R8 Wiki. This content is not monetized in any way. Please don't use this music unless you have approval from KaosRio!
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dgXrY1UHQp0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/g6x66LBRjP8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/cynKCQ4MZQs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/he54eCBUBdY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4pAtDiHALIQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/B6GRSZj3m4M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<a href="https://youtu.be/Ftn91UfR534">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Behind the Scenes</a>
+<a href="https://youtu.be/Mq8MIe4KpcU">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Creepy Ambience [Unused]</a>
+<a href="https://youtu.be/dgXrY1UHQp0">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Track 02</a>
+<a href="https://youtu.be/g6x66LBRjP8">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Under Cover</a>
+<a href="https://youtu.be/cynKCQ4MZQs">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Sea of Doom</a>
+<a href="https://youtu.be/4pAtDiHALIQ">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Day of Reckon</a>
+<a href="https://youtu.be/B6GRSZj3m4M">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5"> </a>
 
 </html>
