@@ -57,7 +57,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://cdn.discordapp.com/avatars/324562831657926661/27a5792c405c54761ecd2b74258ae8a2.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/560586970729021442/5baf5c481b704d59492d375caf9737de.webp?size=128">
 <img src="https://cdn.discordapp.com/avatars/336966170961772544/b886bd33461814f13f58f01fa0268a81.webp?size=128">
-<h3 align="center">Tommytee | <a href="https://twitter.com/Am_A_Hooman">Human</a> | <a href="https://www.twitch.tv/waterswordtv">WaterSword</a> | <a href="https://twitter.com/grimofender">Grimofender</a> | <a href="https://twitter.com/realTECPlayz">Alex H</a></h3>
+<h3 align="center">Tommytee | <a href="https://twitter.com/Am_A_Hooman">Human</a> | <a href="https://discord.gg/qRd6cV4">WaterSword</a> | <a href="https://twitter.com/grimofender">Grimofender</a> | <a href="https://twitter.com/realTECPlayz">Alex H</a></h3>
 
 <h1 align="center">0R8 Developers</h1>
 <img src="https://cdn.discordapp.com/avatars/278205684494106625/1036be3f3593763b74ac221447326288.png?size=128">
