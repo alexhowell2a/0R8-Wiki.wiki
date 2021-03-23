@@ -10,6 +10,11 @@ These mechanics communicate with each other and require the player to travel to 
 
 The 0R8 Wiki is a collaborative enciclopedia about the 0R8 series of video games. Anyone is free to suggest articles on the wiki or create new pages on missing content in order to share what they know. If you see something you'd like to improve, please feel free to help out by adding a new issue in the Issues tab.
 
+***
+
+<h1 align="center">Pages of interest</h1>
+
+[Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Everett](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Everett) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot) | [0R8 Main Menu](https://github.com/alexhowell2a/0R8-Wiki/wiki/Main-menu) | [Base64](https://github.com/alexhowell2a/0R8-Wiki/wiki/Base-64) | [0R8 Soundtrack](https://github.com/alexhowell2a/0R8-Wiki/wiki/Soundtrack) | [Mysteries](https://github.com/alexhowell2a/0R8-Wiki/wiki/Mysteries)
 
 ***
 <h1 align="center">Categories</h1>
@@ -34,11 +39,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://i.ibb.co/Mc0TvQt/0-R8-Mysteries-Wiki-Media-7.png" width="444.5"> </a>
 
 ***
-<h1 align="center">Pages of interest</h1>
 
-[Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Everett](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Everett) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot) | [0R8 Main Menu](https://github.com/alexhowell2a/0R8-Wiki/wiki/Main-menu) | [Base64](https://github.com/alexhowell2a/0R8-Wiki/wiki/Base-64) | [0R8 Soundtrack](https://github.com/alexhowell2a/0R8-Wiki/wiki/Soundtrack)
-
-***
 <h1 align="center">Demo Download</h1>
 
 <h3 align="center">Installer Variant</h3>
