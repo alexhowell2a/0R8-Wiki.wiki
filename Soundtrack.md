@@ -23,9 +23,11 @@ NOTE: The videos are intended for use only in the 0R8 Wiki. This content is not 
 <img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Under Cover</a>
 <a href="https://youtu.be/cynKCQ4MZQs">
 <img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Sea of Doom</a>
-<a href="https://youtu.be/4pAtDiHALIQ">
+<a href="https://youtu.be/he54eCBUBdY">
 <img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Day of Reckon</a>
+<a href="https://youtu.be/4pAtDiHALIQ">
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Menu trailer theme [Unused]</a>
 <a href="https://youtu.be/B6GRSZj3m4M">
-<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5"> </a>
+<img src="https://i.ibb.co/BKvVNX7/0-R8-Soundtrack.png" width="444.5">Menu</a>
 
 </html>
