@@ -54,21 +54,21 @@ Click on any of the buttons to get to the desired page.
 
 
 <h1 align="center">Wiki Contributors</h1>
-<img src="https://i.ibb.co/3dhHkh1/0b61469452be5f0eda2876c694d5613e.webp">
-<img src="https://i.ibb.co/CPf1L37/18752ec169a136a32ce2b6cdefaebe8d.webp">
-<img src="https://i.ibb.co/gykR30K/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f333234353632383331363537393236.webp">
-<img src="https://i.ibb.co/8N76530/0cf7059dbe16ee0cf2aef5c8be13ff60.png">
-<img src="https://i.ibb.co/YdJ17PX/b886bd33461814f13f58f01fa0268a81.webp">
+<img src="https://i.ibb.co/3dhHkh1/0b61469452be5f0eda2876c694d5613e.webp" width="128">
+<img src="https://i.ibb.co/CPf1L37/18752ec169a136a32ce2b6cdefaebe8d.webp" width="128">
+<img src="https://i.ibb.co/gykR30K/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f333234353632383331363537393236.webp" width="128">
+<img src="https://i.ibb.co/8N76530/0cf7059dbe16ee0cf2aef5c8be13ff60.png" width="128">
+<img src="https://i.ibb.co/YdJ17PX/b886bd33461814f13f58f01fa0268a81.webp" width="128">
 <h3 align="center">Tommytee | <a href="https://twitter.com/Am_A_Hooman">Human</a> | <a href="https://docs.google.com/document/d/1gjxkSCE3tHliB7NX8JdCuppxhC31v4lt3TUZIxXnt4Y/view#">WaterSword</a> | <a href="https://twitter.com/grimofender">Grimofender</a> | <a href="https://twitter.com/realTECPlayz">Alex H</a></h3>
 
 <h1 align="center">0R8 Developers</h1>
-<img src="https://i.ibb.co/51rD9ND/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f323738323035363834343934313036.png">
-<img src="https://i.ibb.co/PDYM1VJ/6d8c1502fb7f1ad2eb00dad1172ae072.png">
-<img src="https://i.ibb.co/PZg2D2x/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f323230313533323939353439303238.png">
-<img src="https://i.ibb.co/BgBxZmm/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f333230333039343132333930373634.png">
-<img src="https://i.ibb.co/vVCBRxc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f313532393138343939363333363539.png">
-<img src="https://i.ibb.co/gTyxhkK/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f343233383233363232333032353937.png">
-<img src="https://i.ibb.co/1bPCGGX/b087aeb96aef21a6d480dcf8e7df5b8e.png">
+<img src="https://i.ibb.co/51rD9ND/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f323738323035363834343934313036.png" width="128">
+<img src="https://i.ibb.co/PDYM1VJ/6d8c1502fb7f1ad2eb00dad1172ae072.png" width="128">
+<img src="https://i.ibb.co/PZg2D2x/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f323230313533323939353439303238.png" width="128">
+<img src="https://i.ibb.co/BgBxZmm/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f333230333039343132333930373634.png" width="128">
+<img src="https://i.ibb.co/vVCBRxc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f313532393138343939363333363539.png" width="128">
+<img src="https://i.ibb.co/gTyxhkK/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f343233383233363232333032353937.png" width="128">
+<img src="https://i.ibb.co/1bPCGGX/b087aeb96aef21a6d480dcf8e7df5b8e.png" width="128">
 <h3 align="center"><a href="https://twitter.com/KaosRio">KaosRio</a> | <a href="https://twitter.com/archer8339">Archer833</a> | <a href="https://steamcommunity.com/id/mrheadhunter99/">Aksol</a> | <a href="https://steamcommunity.com/profiles/76561198867060713">Chaotic smol Bean</a> | DaEvilSquirrel | Kirby-chan | <a href="https://steamcommunity.com/id/Hungrygremlin69">rozilla</a></h3>
 
 <h1 align="center">Translations:</h1>
