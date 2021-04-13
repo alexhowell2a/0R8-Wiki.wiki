@@ -54,22 +54,22 @@ Click on any of the buttons to get to the desired page.
 
 
 <h1 align="center">Wiki Contributors</h1>
-<img src="https://cdn.discordapp.com/avatars/744612421209030726/0b61469452be5f0eda2876c694d5613e.webp?size=128">
-<img src="https://cdn.discordapp.com/avatars/541060306315771924/a74f582995f1dac55463915645045bc5.webp?size=128">
-<img src="https://cdn.discordapp.com/avatars/324562831657926661/27a5792c405c54761ecd2b74258ae8a2.webp?size=128">
-<img src="https://cdn.discordapp.com/avatars/560586970729021442/5baf5c481b704d59492d375caf9737de.webp?size=128">
-<img src="https://cdn.discordapp.com/avatars/336966170961772544/b886bd33461814f13f58f01fa0268a81.webp?size=128">
+<img src="https://i.ibb.co/3dhHkh1/0b61469452be5f0eda2876c694d5613e.webp">
+<img src="https://i.ibb.co/CPf1L37/18752ec169a136a32ce2b6cdefaebe8d.webp">
+<img src="https://i.ibb.co/gykR30K/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f333234353632383331363537393236.webp">
+<img src="https://i.ibb.co/8N76530/0cf7059dbe16ee0cf2aef5c8be13ff60.png">
+<img src="https://i.ibb.co/YdJ17PX/b886bd33461814f13f58f01fa0268a81.webp">
 <h3 align="center">Tommytee | <a href="https://twitter.com/Am_A_Hooman">Human</a> | <a href="https://docs.google.com/document/d/1gjxkSCE3tHliB7NX8JdCuppxhC31v4lt3TUZIxXnt4Y/view#">WaterSword</a> | <a href="https://twitter.com/grimofender">Grimofender</a> | <a href="https://twitter.com/realTECPlayz">Alex H</a></h3>
 
 <h1 align="center">0R8 Developers</h1>
-<img src="https://cdn.discordapp.com/avatars/278205684494106625/1036be3f3593763b74ac221447326288.png?size=128">
-<img src="https://cdn.discordapp.com/avatars/232266915672752130/9abf52e83f1ea055aebc636825fd5dee.png?size=128">
-<img src="https://cdn.discordapp.com/avatars/220153299549028352/c6a090da6d192b3665be57f121372c8f.png?size=128">
-<img src="https://cdn.discordapp.com/avatars/320309412390764555/3a477b9cd123d095e2a2c17c88992e6b.png?size=128">
-<img src="https://cdn.discordapp.com/avatars/152918499633659906/0dde5d6d4ec2b04a954694885aa5afc3.png?size=128">
-<img src="https://cdn.discordapp.com/avatars/423823622302597120/50da5c9b4260470d4e1740dd6645b446.png?size=128">
-<img src="https://cdn.discordapp.com/avatars/365905957496029185/4be98f4b35c233908f10521ce0129301.png?size=128">
-<h3 align="center"><a href="https://twitter.com/KaosRio">KaosRio</a> | <a href="https://twitter.com/archer8339">Arher833</a> | <a href="https://steamcommunity.com/id/mrheadhunter99/">Aksol</a> | <a href="https://steamcommunity.com/profiles/76561198867060713">Chaotic smol Bean</a> | DaEvilSquirrel | Kirby-chan | <a href="https://steamcommunity.com/id/Hungrygremlin69">rozilla</a></h3>
+<img src="https://i.ibb.co/51rD9ND/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f323738323035363834343934313036.png">
+<img src="https://i.ibb.co/PDYM1VJ/6d8c1502fb7f1ad2eb00dad1172ae072.png">
+<img src="https://i.ibb.co/PZg2D2x/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f323230313533323939353439303238.png">
+<img src="https://i.ibb.co/BgBxZmm/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f333230333039343132333930373634.png">
+<img src="https://i.ibb.co/vVCBRxc/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f313532393138343939363333363539.png">
+<img src="https://i.ibb.co/gTyxhkK/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f617661746172732f343233383233363232333032353937.png">
+<img src="https://i.ibb.co/1bPCGGX/b087aeb96aef21a6d480dcf8e7df5b8e.png">
+<h3 align="center"><a href="https://twitter.com/KaosRio">KaosRio</a> | <a href="https://twitter.com/archer8339">Archer833</a> | <a href="https://steamcommunity.com/id/mrheadhunter99/">Aksol</a> | <a href="https://steamcommunity.com/profiles/76561198867060713">Chaotic smol Bean</a> | DaEvilSquirrel | Kirby-chan | <a href="https://steamcommunity.com/id/Hungrygremlin69">rozilla</a></h3>
 
 <h1 align="center">Translations:</h1>
 es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) - coming soon | fi-FI (Finnish) - coming soon | it-IT (Italian) - coming soon | de-DE (German) - coming soon
