@@ -43,7 +43,7 @@ Click on any of the buttons to get to the desired page.
 <img src="https://i.ibb.co/VC80YYq/0-R8-Mysteries-Wiki-Media-6.png" width="444.5"> </a>
 <a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Soundtrack">
 <img src="https://i.ibb.co/Mc0TvQt/0-R8-Mysteries-Wiki-Media-7.png" width="444.5"> </a>
-<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Speedrunsk">
+<a href="https://github.com/alexhowell2a/0R8-Wiki/wiki/Speedruns">
 <img src="https://i.ibb.co/5s3Q7GY/0-R8-Mysteries-Wiki-Media-8.png" width="444.5"> </a>
 
 ***
