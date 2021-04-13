@@ -88,12 +88,16 @@ es-ES (Spanish) - coming soon | fr-FR (French) - coming soon | ro-RO (Romanian) 
 
 <h1 align="center">0R8 Social Media</h1>
 
-Official 0R8 Discord Server: [Join](https://discord.gg/SM2PXvj)
+<a href="https://discord.gg/SM2PXvj">
+<img src="https://i.ibb.co/KK9rKm5/4.png" width="128"> </a>
 
-Official 0R8 Instagram page: [Follow](https://www.instagram.com/orb_game/)
+<a href="https://www.instagram.com/orb_game/">
+<img src="https://i.ibb.co/17SYf6P/2.png" width="128"> </a>
 
-Kaos Rio's YouTube channel: [Subscribe](https://www.youtube.com/channel/UCWO3fGdutdM3USOfWAndz6A)
+<a href="https://www.youtube.com/channel/UCWO3fGdutdM3USOfWAndz6A">
+<img src="https://i.ibb.co/6HpBqNb/1.png" width="128"> </a>
 
-Kaos Rio's Twitter page: [Follow](https://twitter.com/KaosRio)
+<a href="https://twitter.com/KaosRio">
+<img src="https://i.ibb.co/893Q0vj/3.png" width="128"> </a>
 
 </html>
