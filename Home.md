@@ -12,6 +12,12 @@ The 0R8 Wiki is a collaborative enciclopedia about the 0R8 series of video games
 
 ***
 
+<h1 align="center">Latest news</h1>
+<a href="https://www.youtube.com/watch?v=o4OpNrXmE4k">
+<img src="https://i.ibb.co/HnjmTCV/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-3.png" class="center"> </a>
+
+***
+
 <h1 align="center">Pages of interest</h1>
 
 [Subject-0C758](https://github.com/alexhowell2a/0R8-Mysteries/wiki/0R8-Demo-Protagonist) | [Everett](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Everett) | [Robot](https://github.com/alexhowell2a/0R8-Mysteries/wiki/Robot) | [0R8 Main Menu](https://github.com/alexhowell2a/0R8-Wiki/wiki/Main-menu) | [Base64](https://github.com/alexhowell2a/0R8-Wiki/wiki/Base-64) | [0R8 Soundtrack](https://github.com/alexhowell2a/0R8-Wiki/wiki/Soundtrack) | [Mysteries](https://github.com/alexhowell2a/0R8-Wiki/wiki/Mysteries)
