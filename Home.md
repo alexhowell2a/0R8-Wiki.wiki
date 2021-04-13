@@ -42,7 +42,7 @@ Click on any of the buttons to get to the desired page.
 
 ***
 
-<h1 align="center">Demo Download</h1>
+<h1 align="center">Demo Download (Windows only)</h1>
 
 <h3 align="center">Installer Variant</h3>
 <a href="https://drive.google.com/file/d/1s38mEHn2ecT2ZULg_y0NBGmlgtqsM9lB/view">
