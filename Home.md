@@ -51,6 +51,10 @@ Click on any of the buttons to get to the desired page.
 <h3 align="center">ZIP Variant</h3>
 <a href="https://drive.google.com/file/d/10g32kOw2cbaM2JAWFPy7nzHdHDHzAQTF/view">
 <img src="https://i.ibb.co/0C5Hwvs/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-1.png" class="center"> </a>
+<a href="https://mega.nz/file/0lggiKQJ#IJ3AvMj0gLbD7Zq5mWsuU3PXPTt1HVAbcyT9kd8hQH4">
+<img src="https://i.ibb.co/6Rq9qqK/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-3.png" class="center"> </a>
+<a href="https://www.mediafire.com/file/cy5ftaqug2c5wvm/0R8.zip/file">
+<img src="https://i.ibb.co/dbGKTvv/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-4.png" class="center"> </a>
 
 
 <h1 align="center">Wiki Contributors</h1>
