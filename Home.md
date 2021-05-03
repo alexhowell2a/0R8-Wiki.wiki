@@ -13,8 +13,8 @@ The 0R8 Wiki is a collaborative enciclopedia about the 0R8 series of video games
 ***
 
 <h1 align="center">Latest news</h1>
-<a href="https://www.youtube.com/watch?v=o4OpNrXmE4k">
-<img src="https://i.ibb.co/HnjmTCV/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-3.png" class="center"> </a>
+<a href="https://www.youtube.com/watch?v=rXDHYkkykmE">
+<img src="https://i.ibb.co/kHS2Xz3/Yellow-and-Orange-Rectangles-Modern-Swiss-Business-Retractable-Exhibition-Banner-3.png" class="center"> </a>
 
 ***
 
